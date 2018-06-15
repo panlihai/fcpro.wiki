@@ -2,6 +2,8 @@
 http://www.grapecity.com.cn/blogs/spread-sheets-v11sp1-support-npm,
 spread-sheet售后支持电话：02988331988（葡萄城控件转620）,
 售后邮箱：support.xa@grapecity.com     Clark.Pan@grapecity.com   Dexter.Yao@grapecity.com
+### 升级原因：
+AOT打包对代码要求比较严格，Spread-sheetV11.0.0版本AOT打包不通过，升级到V11.1.xAOT打包通过后，项目性能会好很多，建议升级。
 # 新版本使用方法步骤：
 ### 第一步：
 删除assets/plugin/spread整个文件夹，在package的dependencies新增依赖：
