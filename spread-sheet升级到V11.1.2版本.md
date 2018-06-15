@@ -1,5 +1,7 @@
 最新的SpreadJS V11.1.x可以直接npm 安装，并且在Angular中可以直接import
 http://www.grapecity.com.cn/blogs/spread-sheets-v11sp1-support-npm,
+spread-sheet售后支持电话：02988331988（葡萄城控件转620）,
+售后邮箱：support.xa@grapecity.com     Clark.Pan@grapecity.com   Dexter.Yao@grapecity.com
 # 新版本使用方法步骤：
 ### 第一步：
 删除assets/plugin/spread整个文件夹，在package的dependencies新增依赖：
