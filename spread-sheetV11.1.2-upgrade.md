@@ -1,3 +1,4 @@
+# spread sheet升级到V11.1.2版本
 最新的SpreadJS V11.1.x可以直接npm 安装，并且在Angular中可以直接import
 http://www.grapecity.com.cn/blogs/spread-sheets-v11sp1-support-npm,
 spread-sheet售后支持电话：02988331988（葡萄城控件转620）,
